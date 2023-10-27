@@ -48,5 +48,5 @@ Les réunions avec le client devront être organisées régulièrement pour recu
 - [ ] Jeu multijoueur à distance ou local.
 - [ ] Système de vote pour les décisions.
 
-### Budget :
+## Budget :
 Le budget sera défini dans un devis séparé en fonction des coûts de développement, de design, de test et d'hébergement
