@@ -38,15 +38,15 @@ Créer une expérience immersive où les joueurs participent à une aventure tex
 Le jeu doit respecter les droits d'auteur et ne pas enfreindre les lois sur la propriété intellectuelle.
 La plateforme de jeu doit prendre en charge les interactions en ligne pour le mode multijoueur à distance.
 
-## Méthodologie et Planning :
+## Méthodologie et Planning
 Le projet devra être développé dans un délai inférieur à 12 mois, avec des jalons clés à respecter pour chaque phase de développement.
 Les réunions avec le client devront être organisées régulièrement pour recueillir des commentaires et des retours.
 
-## Fonctionnalités Minimum (MVP) :
+## Fonctionnalités Minimum (MVP)
 - [ ] Les joueurs peuvent participer à une aventure textuelle.
 - [ ] Possibilité de faire des choix multiples.
 - [ ] Jeu multijoueur à distance ou local.
 - [ ] Système de vote pour les décisions.
 
-## Budget :
+## Budget
 Le budget sera défini dans un devis séparé en fonction des coûts de développement, de design, de test et d'hébergement
