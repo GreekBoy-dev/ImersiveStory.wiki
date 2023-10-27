@@ -1,5 +1,5 @@
 # Rédaction du cahier des charges
-*By Marwa*
+*Par Chennaoui Marwa*
 
 ## Présentation Client
 Emilie Ludo est une entrepreneuse dans le domaine du jeu de société.
