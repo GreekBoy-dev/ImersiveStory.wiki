@@ -1,0 +1,52 @@
+# Rédaction du cahier des charges
+*By Marwa*
+
+## Présentation Client
+Emilie Ludo est une entrepreneuse dans le domaine du jeu de société.
+Elle ne semble pas posséder de connaissance dans le domaine informatique.
+
+## Description du Projet
+Il s'agit d'un jeu de société sous forme de jeu d'aventure textuelle, où les joueurs interagissent avec un scénario textuel, font des choix multiples, en incarnant un avatar (héros) de leur choix.
+ Le jeu peut être joué en mode multijoueur à distance ou en local.
+Il inclut également un système de vote pour les choix des joueurs, c’est-à-dire, que si une action doit être décidée pour un groupe de joueurs, le vote doit être soit unanime, soit supérieur à 50% pour être sélectionné.
+
+## Objectif
+Créer une expérience immersive où les joueurs participent à une aventure textuelle, prennent des décisions, et influencent l'histoire. Le jeu doit être divertissant et captivant, et modifiable à tout moment par une entité nommé « Maitre de jeu » (joueur), faisant office d’intervenant.
+
+## Besoins fonctionnels
+### Utilisateurs
+*Le joueur doit pouvoir interagir avec:*
+- [ ] L'histoire (Texte narratif)
+- [ ] Des choix multiples, étant impacté par :
+  - [ ] La configuration de classe (guerrier, etc…)
+  - [ ] Son niveau
+  - [ ] Ses items (objets)
+- [ ] Le jeu doit être disponible en :
+  - [ ] Multijoueur
+  - [ ] Solo
+
+### Maître de Jeu
+*Il s’agit d’un intervenant pouvant :*
+- [ ] Modifier le récit
+- [ ] Insérer du contenu ou obstacles en plein milieu de jeu
+- [ ] Intervenir dans le jeu pour maintenir la progression des joueurs
+
+### Ajout d'une map (carte de jeu)
+*Les joueurs doivent pouvoir explorer une carte virtuelle liée à l'histoire et s’y déplacer.*
+
+## Contraintes Techniques / Légales
+Le jeu doit respecter les droits d'auteur et ne pas enfreindre les lois sur la propriété intellectuelle.
+La plateforme de jeu doit prendre en charge les interactions en ligne pour le mode multijoueur à distance.
+
+## Méthodologie et Planning :
+Le projet devra être développé dans un délai inférieur à 12 mois, avec des jalons clés à respecter pour chaque phase de développement.
+Les réunions avec le client devront être organisées régulièrement pour recueillir des commentaires et des retours.
+
+## Fonctionnalités Minimum (MVP) :
+- [ ] Les joueurs peuvent participer à une aventure textuelle.
+- [ ] Possibilité de faire des choix multiples.
+- [ ] Jeu multijoueur à distance ou local.
+- [ ] Système de vote pour les décisions.
+
+### Budget :
+Le budget sera défini dans un devis séparé en fonction des coûts de développement, de design, de test et d'hébergement
