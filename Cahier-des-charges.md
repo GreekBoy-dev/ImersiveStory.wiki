@@ -50,3 +50,10 @@ Les réunions avec le client devront être organisées régulièrement pour recu
 
 ## Budget
 Le budget sera défini dans un devis séparé en fonction des coûts de développement, de design, de test et d'hébergement
+
+## Timeline
+
+| Semaine       | Informations |
+| ------------- | ------------- |
+| S1  | Création du cahier des charges|
+| S2  | Initialisation du MVP#01  |
