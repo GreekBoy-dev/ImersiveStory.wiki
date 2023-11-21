@@ -19,9 +19,7 @@ Salut comment ça va ?
 Très bien et toi ?
 ```
 L’interpréteur s’attend à ne recevoir qu'une ligne de donnée, et ne lira donc pas la suite...
-```
-⚠️ Cette fonctionnalité pourrait être implémenté dans les futures versions !
-```
+> ⚠️ Cette fonctionnalité pourrait être implémenté dans les futures versions !
 
 ### <u>Exceptions dans les blocs de données</u>
 - ``SI``
