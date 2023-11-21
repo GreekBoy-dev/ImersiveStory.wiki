@@ -58,8 +58,7 @@ Lorsque vous déclarez des variables de cette manière là, l’interpréteur va
 En l’occurrence ici, ces données sont insérés dans le fichier variables.JSON où elles pourront à nouveau être consultés.
 
 #### <u>Appeler une variable</u>
-Ici, il s'agit d'utiliser le délimiteur `|` de part et d'autre de la variable afin<br>
-que l’interpréteur puisse lire la valeur dans les variables.
+Ici, il s'agit d'utiliser le délimiteur `|` de part et d'autre de la variable afin que l’interpréteur puisse lire la valeur dans les variables.
 
 Exemple:
 ```
