@@ -71,8 +71,6 @@ nar = Narrateur
 |nar|: Salut, eh oui, je suis le |nar| !
 ```
 
-
-
 ### <u>Entrer du texte utilisateur</u>
 Exemple:
 ```
