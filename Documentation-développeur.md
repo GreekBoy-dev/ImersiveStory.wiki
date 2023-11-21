@@ -21,9 +21,10 @@ L’interpréteur s’attend à ne recevoir qu'une ligne de donnée, et ne lira 
 ```
 
 ### Exceptions dans les blocs de données:
-- [x] ``:: SI ::`` terminé par un ``:: E_SI ::``
-- [x] ``:: VARIABLE ::`` terminé par un ``:: E_VARIABLE ::``
-E signifiant END 
+- [x] ``:: SI ::``
+- [x] ``:: VARIABLE ::``
+Ces blocs-ci, se terminent avec un **E_[type_instruction]**, donc tous ce qui est entre les 2 :: [INSTRUCTIONS] :: sera<br>
+compté par l’interprétateur.
 
 
 ### Afficher du texte
