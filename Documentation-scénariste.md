@@ -27,9 +27,10 @@ Salut comment ça va ?
 ### <u>Exceptions dans les blocs de données</u>
 - ``SI``
 - ``VARIABLE``
+
 <br>
-Les **blocs de données** sont, comme son nom le dit, *des blocs* où l'on peut insérer plusieurs lignes.<br>
-Les blocs se ferment avec **E_<instruction>** (ex: ``E_SI``).<br>
+Les <b>blocs de données</b> sont, comme son nom le dit, des blocs où l'on peut insérer plusieurs lignes.
+Les blocs se ferment avec un E_<instruction> (ex: E_SI).
 Donc tout ce qui est entre les délimiteurs seront pris en compte par l’interprétateur.
 
 ### <u>Afficher du texte</u>
@@ -41,6 +42,9 @@ Salut comment ça va ?
 
 
 ### <u>Gestion des variables</u>
+#### <u>Stockage de valeur forcée</u>
+Une valeur forcée, dit autrement, correspond juste au fait de stocker une valeur en l'écrivant explicitement dans<br>
+votre code...
 Exemple:
 ```
 :: VARIABLE ::
@@ -49,9 +53,24 @@ sexe_heros = H
 :: E_VARIABLE ::
 ```
 Explications:
-Lorsque vous déclarez des variables de cette manière là, l'interpreteur va lire de cette facon là:
-``clé : valeur``, qui n'est autre que la syntaxe d'un dictionnaire ou d'un JSON.
+Lorsque vous déclarez des variables de cette manière là, l’interpréteur va lire de cette façon là:<br>
+``clé : valeur``, qui n'est autre que la syntaxe d'un dictionnaire ou d'un JSON.<br>
 En l’occurrence ici, ces données sont insérés dans le fichier variables.JSON où elles pourront à nouveau être consultés.
+
+#### <u>Appeler une variable</u>
+Ici, il s'agit d'utiliser le délimiteur `|` de part et d'autre de la variable afin<br>
+que l’interpréteur puisse lire la valeur dans les variables.
+
+Exemple:
+```
+:: VARIABLE ::
+nar = Narrateur
+:: E_VARIABLE ::
+
+:: TEXTE ::
+|nar|: Salut, eh oui, je suis le |nar| !
+```
+
 
 
 ### <u>Entrer du texte utilisateur</u>
