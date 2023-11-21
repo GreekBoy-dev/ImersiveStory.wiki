@@ -18,7 +18,10 @@ Malheureusement, à l'heure actuelle, si vous faites des blocs comme ceci, il y 
 Salut comment ça va ?
 Très bien et toi ?
 ```
-L’interpréteur s’attend à ne recevoir qu'une ligne de donnée, et ne lira donc pas la suite...
+L’interpréteur s’attend à ne recevoir qu'une ligne de donnée, et ne lira donc pas la suite et vous obtiendrez donc:
+```
+Salut comment ça va ?
+```
 > ⚠️ Cette fonctionnalité pourrait être implémenté dans les futures versions !
 
 ### <u>Exceptions dans les blocs de données</u>
