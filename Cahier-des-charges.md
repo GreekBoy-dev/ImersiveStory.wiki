@@ -7,8 +7,9 @@ Elle ne semble pas posséder de connaissance dans le domaine informatique.
 
 ## Description du Projet
 Il s'agit d'un jeu de société sous forme de jeu d'aventure textuelle, où les joueurs interagissent avec un scénario textuel, font des choix multiples, en incarnant un avatar (héros) de leur choix.
- Le jeu peut être joué en mode multijoueur à distance ou en local.
-Il inclut également un système de vote pour les choix des joueurs, c’est-à-dire, que si une action doit être décidée pour un groupe de joueurs, le vote doit être soit unanime, soit supérieur à 50% pour être sélectionné.
+
+Le jeu peut être joué en mode multijoueur à distance ou en local.
+Il inclut également un système de vote pour les choix des joueurs, c’est-à-dire, que si une action doit être décidée pour un groupe de joueurs, le vote doit être soit unanime, soit supérieur à 50% pour être appliqué
 
 ## Objectif
 Créer une expérience immersive où les joueurs participent à une aventure textuelle, prennent des décisions, et influencent l'histoire. Le jeu doit être divertissant et captivant, et modifiable à tout moment par une entité nommé « Maitre de jeu » (joueur), faisant office d’intervenant.
@@ -16,9 +17,9 @@ Créer une expérience immersive où les joueurs participent à une aventure tex
 ## Besoins fonctionnels
 ### Utilisateurs
 *Le joueur doit pouvoir interagir avec:*
-- [ ] L'histoire (Texte narratif)
+- [ ] L'histoire, entrer du texte (Texte narratif)
 - [ ] Des choix multiples, étant impacté par :
-  - [ ] La configuration de classe (guerrier, etc…)
+  - [ ] La configuration de classe des personnages (guerrier, etc…)
   - [ ] Son niveau
   - [ ] Ses items (objets)
 - [ ] Le jeu doit être disponible en :
@@ -27,12 +28,15 @@ Créer une expérience immersive où les joueurs participent à une aventure tex
 
 ### Maître de Jeu
 *Il s’agit d’un intervenant pouvant :*
-- [ ] Modifier le récit
-- [ ] Insérer du contenu ou obstacles en plein milieu de jeu
+- [ ] Modifier le niveau de difficulté ou changer l'emplacement ou conditions de certains événements.
 - [ ] Intervenir dans le jeu pour maintenir la progression des joueurs
 
 ### Ajout d'une map (carte de jeu)
 *Les joueurs doivent pouvoir explorer une carte virtuelle liée à l'histoire et s’y déplacer.*
+```
+⚠️ Pour le moment, cette carte ne sera qu'un menu textuel associé à un numéro ou une lettre,
+mais une nouvelle fonctionnalité pourrait voir le jour si les deadlines nous le permettent.
+``` 
 
 ## Contraintes Techniques / Légales
 Le jeu doit respecter les droits d'auteur et ne pas enfreindre les lois sur la propriété intellectuelle.
@@ -45,14 +49,15 @@ Les réunions avec le client devront être organisées régulièrement pour recu
 ## Fonctionnalités Minimum (MVP)
 - [ ] Les joueurs peuvent participer à une aventure textuelle.
 - [ ] Possibilité de faire des choix multiples.
-- [ ] Jeu multijoueur à distance ou local.
-- [ ] Système de vote pour les décisions.
+- [ ] Gestion des variables de jeu (fichier JSON)
 
 ## Budget
 Le budget sera défini dans un devis séparé en fonction des coûts de développement, de design, de test et d'hébergement
 
-## Timeline
+## Diagrammes UML (pour les développeurs)
+Consultables [ici (disponible prochainement)](https://github.com/SaigoNoo/ImmersiveStory/UML)
 
+## Timeline
 | Semaine       | Informations |
 | ------------- | ------------- |
 | S1  | Création du cahier des charges|
