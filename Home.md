@@ -1,1 +1,6 @@
-Welcome to the ImersiveStory wiki!
+# ImmersiveStory
+
+## Catégories:
+- [Documentation utilisateur](#)
+- [Documentation développeur](#)
+- [Cahier des charges](#)
