@@ -28,9 +28,9 @@ Salut comment ça va ?
 - ``SI``
 - ``VARIABLE``
 <br>
-Ces blocs, se terminent avec un **:: E_<instruction> ::** (ex: ``E_SI``).<br>
-Donc tout ce qui est entre les délimiteurs seront pris en compte par ## l’interprétateur.
-
+Les **blocs de données** sont, comme son nom le dit, *des blocs* où l'on peut insérer plusieurs lignes.<br>
+Les blocs se ferment avec **E_<instruction>** (ex: ``E_SI``).<br>
+Donc tout ce qui est entre les délimiteurs seront pris en compte par l’interprétateur.
 
 ### <u>Afficher du texte</u>
 Exemple:
