@@ -1,8 +1,5 @@
 # Documentation développeur
 
-## Index:
-1. Syntaxe ISF
-
 ## Syntaxe ISF
 Eh oui, comme vous l'aurez compris, l'ISF (**I**mmersive **S**tory **F**ormat) est un format simple qui permet a partir d'un fichier texte, d’exécuter une série d'instructions
 sans avoir pour autant de grosses notions en développement.
@@ -29,13 +26,33 @@ L’interpréteur s’attend à ne recevoir qu'une ligne de donnée, et ne lira 
 E signifiant END 
 
 
-### :: TEXTE ::
+### Afficher du texte
 Exemple:
 ```
 :: TEXTE ::
 Salut comment ça va ?
 ```
+
+
+### Gestion des variables
+Exemple:
+```
+:: VARIABLE ::
+age_heros = 18
+sexe_heros = H
+:: E_VARIABLE ::
+```
 Explications:
+Lorsque vous déclarez des variables de cette manière là, l'interpreteur va lire de cette facon là:
+``clé : valeur``, qui n'est autre que la syntaxe d'un dictionnaire ou d'un JSON.
+En l’occurrence ici, ces données sont insérés dans le fichier variables.JSON où elles pourront à nouveau être consultés.
 
 
-Rédaction à reprendre
+### Entrer tu texte utilisateur
+Exemple:
+```
+:: ENTREE :: > nom_heros
+Entrer le nom: 
+```
+Explications:
+Lorsque vous appelez ENTREE, vous aurez la possibilité d'entrer du texte et de le stocker en variable. Vous l'aurez compris, le > signifie qu'il faut exporter le résultat dans la variable donnée.
