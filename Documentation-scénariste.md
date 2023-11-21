@@ -1,14 +1,17 @@
-# Documentation développeur
+# Documentation scénariste
+Ceci est la documentation officiel pour les scénaristes.<br>
+Vous trouverez ici, toutes les infos sur la syntaxe à utiliser pour développer vos propres scénarios.
 
 ## Syntaxe ISF
 Eh oui, comme vous l'aurez compris, l'ISF (**I**mmersive **S**tory **F**ormat) est un format simple qui permet a partir d'un fichier texte, d’exécuter une série d'instructions
 sans avoir pour autant de grosses notions en développement.
 
-### Délimiteurs d'instructions
+### <u>Délimiteurs d'instructions</u>
 Syntaxe bien typique à ce format, tout ce qui se trouve entre 2 ``::`` sera considéré comme une instruction pour l’interprétateur.<br>
 Vous pouvez écrire: ``::TEXTE::`` ou bien ``:: TEXTE ::``, tout a été pensé pour ne pas avoir de problème d’interprétation !
 
-### Limite dans l'utilisation de cette syntaxe
+### <u>Limite dans l'utilisation de cette syntaxe</u>
+
 Malheureusement, à l'heure actuelle, si vous faites des blocs comme ceci, il y aura un soucis:
 ```
 :: TEXTE ::
@@ -17,18 +20,18 @@ Très bien et toi ?
 ```
 L’interpréteur s’attend à ne recevoir qu'une ligne de donnée, et ne lira donc pas la suite...
 ```
-⚠️ Cette fonctionnalité pourrait être implémenté dans de futures releases !
+⚠️ Cette fonctionnalité pourrait être implémenté dans les futures versions !
 ```
 
-### Exceptions dans les blocs de données:
-- [x] ``:: SI ::``
-- [x] ``:: VARIABLE ::``
+### <u>Exceptions dans les blocs de données</u>
+- ``SI``
+- ``VARIABLE``
 <br>
-Ces blocs-ci, se terminent avec un **E_[type_instruction]**, donc tous ce qui est entre les 2 :: [INSTRUCTIONS] :: sera<br>
-compté par l’interprétateur.
+Ces blocs, se terminent avec un **:: E_<instruction> ::** (ex: ``E_SI``).<br>
+Donc tout ce qui est entre les délimiteurs seront pris en compte par ## l’interprétateur.
 
 
-### Afficher du texte
+### <u>Afficher du texte</u>
 Exemple:
 ```
 :: TEXTE ::
@@ -36,7 +39,7 @@ Salut comment ça va ?
 ```
 
 
-### Gestion des variables
+### <u>Gestion des variables</u>
 Exemple:
 ```
 :: VARIABLE ::
@@ -50,7 +53,7 @@ Lorsque vous déclarez des variables de cette manière là, l'interpreteur va li
 En l’occurrence ici, ces données sont insérés dans le fichier variables.JSON où elles pourront à nouveau être consultés.
 
 
-### Entrer tu texte utilisateur
+### <u>Entrer du texte utilisateur</u>
 Exemple:
 ```
 :: ENTREE :: > nom_heros
