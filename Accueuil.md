@@ -1,6 +1,6 @@
 # ImmersiveStory
 
-## Catégories:
-- [Documentation utilisateur](#)
-- [Documentation développeur](Documentation-développeur)
+## Catégories
+- [Documentation utilisateur (Non existant)](#)
+- [Documentation scénariste (En cours...)](Documentation-scénariste)
 - [Cahier des charges](Cahier-des-charges)
