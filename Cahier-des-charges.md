@@ -33,10 +33,8 @@ Créer une expérience immersive où les joueurs participent à une aventure tex
 
 ### Ajout d'une map (carte de jeu)
 *Les joueurs doivent pouvoir explorer une carte virtuelle liée à l'histoire et s’y déplacer.*
-```
-⚠️ Pour le moment, cette carte ne sera qu'un menu textuel associé à un numéro ou une lettre,
+> ⚠️ Pour le moment, cette carte ne sera qu'un menu textuel associé à un numéro ou une lettre,
 mais une nouvelle fonctionnalité pourrait voir le jour si les deadlines nous le permettent.
-``` 
 
 ## Contraintes Techniques / Légales
 Le jeu doit respecter les droits d'auteur et ne pas enfreindre les lois sur la propriété intellectuelle.
