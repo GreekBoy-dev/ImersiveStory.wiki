@@ -53,7 +53,7 @@ Les réunions avec le client devront être organisées régulièrement pour recu
 Le budget sera défini dans un devis séparé en fonction des coûts de développement, de design, de test et d'hébergement
 
 ## Diagrammes UML (pour les développeurs)
-Consultables [ici (disponible prochainement)](https://github.com/SaigoNoo/ImmersiveStory/UML)
+Consultables [ici](https://github.com/SaigoNoo/ImersiveStory/tree/mvpV2/UML)
 
 ## Timeline
 | Semaine       | Informations |
