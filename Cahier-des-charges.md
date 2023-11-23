@@ -71,11 +71,17 @@ Afficher des informations sur les choix des joueurs et leur progression.
 
 Assurer la synchronisation en temps réel de la carte entre tous les joueurs et le Maître de Jeu.
 Éviter les incohérences ou les conflits dans la visualisation de la carte.
-Communication :
+
+#### Communication :
 
 Intégrer des fonctionnalités de communication entre les joueurs et le Maître de Jeu pendant l'exploration de la carte.
 Faciliter les discussions sur les choix, les découvertes, et les défis rencontrés.
 La mise en œuvre de ces fonctionnalités permettra une expérience immersive où l'exploration de la carte est intégrée à l'histoire du jeu, offrant des interactions variées en fonction des choix des joueurs, de leur classe, de leur niveau, et des obstacles introduits par le Maître de Jeu.
+
+## Contraintes Techniques / Légales
+Respecter les droits d'auteur et les lois sur la propriété intellectuelle.
+Plateforme de jeu compatible avec le mode multijoueur en ligne. 
+
 ## Méthodologie et Planning
 Le projet devra être développé dans un délai inférieur à 12 mois, avec des jalons clés à respecter pour chaque phase de développement.
 Les réunions avec le client devront être organisées régulièrement pour recueillir des commentaires et des retours.
