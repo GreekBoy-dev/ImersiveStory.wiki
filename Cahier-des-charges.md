@@ -16,24 +16,28 @@ Créer une expérience immersive où les joueurs participent à une aventure tex
 
 ## Besoins fonctionnels
 ### Utilisateurs
-*Le joueur doit pouvoir interagir avec:*
-Affichage de la Carte :
+
+* Affichage de la Carte :
 
 Afficher la carte du monde virtuel dans l'interface utilisateur.
 Permettre aux joueurs de zoomer/dézoomer pour avoir une vue détaillée ou globale.
-Exploration :
+
+* Exploration :
 
 Permettre aux joueurs de se déplacer librement sur la carte en utilisant des commandes spécifiques (touches directionnelles, clics de souris, etc.).
 Limiter les déplacements en fonction de la progression de l'histoire, des obstacles ou des conditions spécifiques liées à la classe, au niveau, ou aux objets du joueur.
-Points d'Intérêt :
+
+* Points d'Intérêt :
 
 Marquer des points d'intérêt sur la carte liés à l'histoire.
 Afficher des informations contextuelles lorsqu'un joueur atteint un point d'intérêt.
-Interactions Spatiales :
+
+* Interactions Spatiales :
 
 Permettre aux joueurs d'interagir avec des éléments spécifiques sur la carte, tels que des personnages non-joueurs (PNJ), des objets, ou des lieux particuliers.
 Afficher des options d'interaction contextuelles en fonction de la position du joueur.
-Obstacles et Défis :
+
+* Obstacles et Défis :
 
 Introduire des obstacles ou des défis spécifiques sur la carte qui nécessitent des actions particulières de la part des joueurs.
 Ajuster la difficulté en fonction du niveau du joueur et de sa classe.
