@@ -95,7 +95,7 @@ Les réunions avec le client devront être organisées régulièrement pour recu
 Le budget sera défini dans un devis séparé en fonction des coûts de développement, de design, de test et d'hébergement
 
 ## Diagrammes UML (pour les développeurs)
-Consultables [ici](https://github.com/SaigoNoo/ImersiveStory/tree/mvpV2/UML)
+Consultables [ici](https://lucid.app/documents/view/a581c294-b5d7-49c7-899f-2f9d461ca01d)
 
 ## Timeline
 | Semaine       | Informations |
